@@ -24,8 +24,10 @@ prior-art audit; no priority claim.
 
 ## Status labels
 - **Written:** middle-word impossibility theorem below.
-- **Computational:** bound-5 witnesses `11^c`, odd `c<=23`, folding
-  towers give all `11^n` with odd part `<=23`, every `n<=24`
+- **Computational:** bound-5 witnesses `11^c`, odd `c<=25` (c=25 seed
+  `a=32778538469153562672480054`, word length 74, found by random search
+  ~1.9e8 trials in one stream, recomputed exactly by the checker),
+  folding towers give all `11^n` with odd part `<=25`, every `n<=26`
   (`check_zaremba.py`); uniform auxiliary pair impossible mod 11
   (prior lane). `check_middle.py` (exact, explicit guards, passes
   under `python3` and `python3 -O`): concatenation formula on 3000
@@ -39,7 +41,7 @@ prior-art audit; no priority claim.
 - **CLAIM (not ours):** bound-five powers of seven report; Giraudin
   Hexagon 2611.00715 breaks Shkredov Prop. 35 C-independence.
 - **Open:** bound-5 all `11^n`; auxiliary-factor/S2 seed with uniform
-  two-step fold; seed frontier `c = 25, 27, ...`.
+  two-step fold; seed frontier `c = 27, 29, ...`.
 
 ## Middle-word theorem (written)
 
@@ -79,7 +81,7 @@ with denominator still a pure power of 11 is covered by replacing
 close the odd step.
 
 ## Residual and next flip
-- Seed search `c = 25, 27, ...` (random-search hit probability decays
+- Seed search `c = 27, 29, ...` (random-search hit probability decays
   like `11^(-0.33c)`; frontier extension is computational, not a proof
   for all `n`).
 - Auxiliary-factor seed: word with denominator `11^c * t`, `t > 1`,
