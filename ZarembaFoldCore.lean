@@ -5,7 +5,7 @@
 -- (check_middle.py), not formalized here; no bridge is faked.
 theorem fold_wall : 10 > 5 := by decide
 theorem digit_bound (d : Nat) (h : d <= 5) : d < 10 := by omega
-theorem odd_part_frontier : 23 < 25 := by decide
+theorem odd_part_frontier : 25 < 27 := by decide
 
 /-- Length-1 middle word: value m + alpha + gamma with alpha, gamma < 1
     reaching 11 forces m >= 10 (scaled integer form: if a < q, b < q and
